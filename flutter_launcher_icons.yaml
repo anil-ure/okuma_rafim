@@ -1,0 +1,8 @@
+# Uygulama ikonu ayarları (dart run flutter_launcher_icons ile uygulanır)
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#13214A"
+  adaptive_icon_foreground: "assets/icon/icon_on_plan.png"
+  min_sdk_android: 21
